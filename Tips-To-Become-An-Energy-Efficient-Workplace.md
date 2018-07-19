@@ -1,0 +1,12 @@
+
+<p>The businesses of today&rsquo;s generation should work and make an effort to work smarter and more efficient in every aspect of their system. And of course, using energy smartly and efficiently is one of the main focuses of a certain business. It is very suggested that you form an energy saving culture inside the workplace or else your bills will be skyrocketing and will be much higher than it should be.</p>
+<p>But the good thing is that being energy efficient in the workplace is a very easy thing to do. It only requires you to do small steps yet a large leap to bigger savings. Here are some tips on how you become more energy efficient inside the workplace.</p>
+<p><strong>Switch off lights when not in use and install sensors</strong></p>
+<p>A lot of workplaces has their storage rooms, photocopier rooms, archive rooms and kitchens wherein the light inside these rooms are turned off almost all the time. It is suggested that you constantly remind your employees or coworkers to always switch off the light after using the room. More better if you can install occupancy sensors inside these rooms as occupancy sensors account for almost 80% decrease in lighting usage.</p>
+<p><strong>Rely on natural light</strong></p>
+<p>A lot of offices have their blinds shut all throughout the day because of those early morning glares that can be hurtful to the eyes. But as much as possible, rely on the natural light of the sun by opening the blinds and turning off all artificial lights.</p>
+<p><strong>Always turn off your computers</strong></p>
+<p>Before calling it a day, you should always turn off your computers or at least put it into sleep or hibernate mode. If your IT department doesn&rsquo;t allow you to turn off your computers, at least make a suggestion to instead setup a centralized PC shutdown system so that they would wake and turn off all at the same time with just a single tap. Not just your computers but also put all of your computer peripherals such as printers, photocopiers, monitors and projectors into energy saving mode.</p>
+<p><strong>Raise awareness in your whole workplace</strong></p>
+<p>These steps won&rsquo;t be effective if your coworkers aren&rsquo;t aware of the energy saving steps you have been doing. That is why you really need to spread awareness about saving energy among your coworkers and encourage them to do their part too.</p>
+<p>Saving energy truly comes from within the workplace. Know more about energy saving by visiting <a href="https://www.conservergy.com.au">https://www.conservergy.com.au</a>.</p>
